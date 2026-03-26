@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kahkaha Kutusu | Komik Resimler</title>
+  <style>
+    :root { --surface: #fff7df; --ink: #2b1d0e; --accent-soft: #ffd36d; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Trebuchet MS", "Segoe UI", sans-serif; color: var(--ink); background: linear-gradient(180deg, #fff3ce, #fffdf8); }
+    header { background: #fff2c0; border-bottom: 4px solid var(--ink); }
+    .top, .container { max-width: 1100px; margin: 0 auto; padding: 18px 20px; overflow: hidden; }
+    .logo { float: left; font-size: 1.8rem; font-weight: bold; }
+    nav { float: right; margin-top: 8px; }
+    nav a { text-decoration: none; color: var(--ink); font-weight: bold; margin-left: 16px; }
+    .intro { padding-top: 28px; padding-bottom: 10px; }
+    .gallery { overflow: hidden; padding-bottom: 35px; }
+    .item { float: left; width: 31%; margin-right: 3.5%; margin-bottom: 24px; background: #fff; border: 3px solid var(--ink); padding: 14px; min-height: 340px; }
+    .item:nth-child(3n) { margin-right: 0; }
+    .photo {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border: 3px solid var(--ink);
+      display: block;
+      background: #ffe28f;
+    }
+    .caption { margin-top: 14px; padding-top: 12px; border-top: 2px solid var(--ink); line-height: 1.6; }
+    .tip { background: var(--accent-soft); border: 3px solid var(--ink); padding: 20px; margin: 10px 0 30px; }
+    footer { text-align: center; padding: 22px; background: #2b1d0e; color: #fff4d0; }
+    @media (max-width: 800px) {
+      .logo, nav, .item { float: none; width: 100%; }
+      .item { margin-right: 0; min-height: auto; }
+      nav { margin-top: 12px; }
+      nav a { display: inline-block; margin: 0 12px 10px 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="top">
+      <div class="logo">Kahkaha Kutusu</div>
+      <nav aria-label="Ana gezinme">
+        <a href="index.html">Anasayfa</a>
+        <a href="resimler.html">Komik Resimler</a>
+        <a href="videolar.html">Komik Videolar</a>
+        <a href="yazilar.html">Komik Yazilar</a>
+        <a href="kayit.html">Kayit</a>
+        <a href="giris.htm">Giris</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <section class="intro">
+      <h1>Komik Resimler</h1>
+      <p>Bu bolumde gercek gorsel dosyalari yerine, yalnizca HTML ile hazirlanmis mizahi sahne kutulari kullanildi. Her kutu kisa bir komik durumu anlatiyor.</p>
+    </section>
+    <aside class="tip"><strong>Mini not:</strong> Bazen en komik sey fotografin kendisi degil, altina yazilan cumledir. O yuzden her gorselin altinda kisa bir yorum var.</aside>
+    <section class="gallery" aria-label="Komik gorsel kutulari">
+      <article class="item"><img class="photo" src="https://placehold.co/600x400/fed36f/2b1d0e?text=Toplanti+5+dakika+surer" alt="Uzayan toplantiyi mizahi sekilde anlatan gorsel"><div class="caption">Kahramanimiz dizustu bilgisayari kapatmaya hazirlanirken birinin "Hazir herkes buradayken..." cumlesini duyar.</div></article>
+      <article class="item"><img class="photo" src="https://placehold.co/600x400/ffd99a/2b1d0e?text=Bir+sey+bakip+cikacaktim" alt="Internette fazla vakit gecirmeyi anlatan komik gorsel"><div class="caption">Aradan 47 dakika gecer, konu hala odev degildir. Ama uc farkli komik kedi videosu izlenmistir.</div></article>
+      <article class="item"><img class="photo" src="https://placehold.co/600x400/ffbf73/2b1d0e?text=Ilk+gun+spor+efsaneligi" alt="Spora yeni baslayani anlatan komik gorsel"><div class="caption">Henuz tek mekik cekmeden "degisim basladi" hissine kapilmak tamamen insani bir davranistir.</div></article>
+      <article class="item"><img class="photo" src="https://placehold.co/600x400/ffe7ae/2b1d0e?text=Otobuse+yetisme+kosusu" alt="Otobusu yakalamaya calisan kisiyi anlatan komik gorsel"><div class="caption">Bilimsel olarak yetisme ihtimali dusuk olsa da toplum olarak bu kosuya hala inaniyoruz.</div></article>
+      <article class="item"><img class="photo" src="https://placehold.co/600x400/f9cf7b/2b1d0e?text=Buzdolabina+neden+geldim" alt="Buzdolabini acip ne aradigini unutan kisiyi anlatan komik gorsel"><div class="caption">Belki aclik degil, sadece serin bir ilham araniyordur. Cevap raflarin arasinda bulunamadi.</div></article>
+      <article class="item"><img class="photo" src="https://placehold.co/600x400/ffd27f/2b1d0e?text=5+dakika+daha" alt="Alarmi erteleyen kisiyi anlatan komik gorsel"><div class="caption">Zaman yonetimi konusunda yaratici fakat sonuc odakli olmayan bireylerin ortak sabah tablosu.</div></article>
+    </section>
+  </main>
+  <footer><p>Kahkaha Kutusu | Komik Resimler Bolumu</p></footer>
+</body>
+</html>

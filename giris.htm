@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kahkaha Kutusu | Giris</title>
+  <style>
+    :root { --ink: #24170e; --surface: #fff3d7; --line: #24170e; --accent: #ff6b35; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Trebuchet MS", "Segoe UI", sans-serif; color: var(--ink); background: linear-gradient(180deg, #ffe5b7 0%, #fffdf8 100%); }
+    header { background: #fff2cd; border-bottom: 4px solid var(--line); }
+    .top, .container { max-width: 920px; margin: 0 auto; padding: 18px 20px; overflow: hidden; }
+    .logo { float: left; font-size: 1.8rem; font-weight: bold; }
+    nav { float: right; margin-top: 8px; }
+    nav a { text-decoration: none; color: var(--ink); font-weight: bold; margin-left: 16px; }
+    .login-box { margin: 40px auto 30px; max-width: 540px; background: rgba(255,255,255,0.92); border: 3px solid var(--line); padding: 26px; }
+    .helper { background: var(--surface); border-left: 6px solid var(--line); padding: 14px; margin-bottom: 18px; line-height: 1.6; }
+    label { display: block; font-weight: bold; margin-bottom: 8px; }
+    input { width: 100%; padding: 12px; margin-bottom: 16px; border: 2px solid var(--line); font-size: 1rem; background: #fffef9; }
+    .inline { margin-bottom: 18px; }
+    .inline input { width: auto; margin: 0 8px 0 0; }
+    input[type="submit"] { background: var(--accent); color: #fff; font-weight: bold; cursor: pointer; }
+    footer { text-align: center; padding: 22px; background: #24170e; color: #fff0cf; }
+    @media (max-width: 800px) {
+      .logo, nav { float: none; }
+      nav { margin-top: 12px; }
+      nav a { display: inline-block; margin: 0 12px 10px 0; }
+      .login-box { margin-top: 30px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="top">
+      <div class="logo">Kahkaha Kutusu</div>
+      <nav aria-label="Ana gezinme">
+        <a href="index.html">Anasayfa</a>
+        <a href="resimler.html">Komik Resimler</a>
+        <a href="videolar.html">Komik Videolar</a>
+        <a href="yazilar.html">Komik Yazilar</a>
+        <a href="kayit.html">Kayit</a>
+        <a href="giris.htm">Giris</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <section class="login-box">
+      <h1>Siteye Giris Yap</h1>
+      <p>Bu alan da goruntu amaclidir. Giris formu HTML dogrulama kurallari icerir.</p>
+      <div class="helper">E-posta alani gecerli formatta doldurulmali, sifre alani bos birakilamaz ve en az 8 karakter olmalidir.</div>
+      <form action="#" method="post">
+        <label for="giris-eposta">E-posta</label>
+        <input type="email" id="giris-eposta" name="giris-eposta" required placeholder="ornek@mail.com">
+        <label for="giris-sifre">Sifre</label>
+        <input type="password" id="giris-sifre" name="giris-sifre" required minlength="8" placeholder="Sifrenizi giriniz">
+        <label class="inline" for="beni-hatirla"><input type="checkbox" id="beni-hatirla" name="beni-hatirla">Beni hatirla</label>
+        <input type="submit" value="Giris Yap">
+      </form>
+    </section>
+  </main>
+  <footer><p>Kahkaha Kutusu | Giris Sayfasi</p></footer>
+</body>
+</html>

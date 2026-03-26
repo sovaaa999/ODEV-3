@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kahkaha Kutusu | Komik Videolar</title>
+  <style>
+    :root { --ink: #23180e; --surface: #ffe6b8; --accent: #ff6b35; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Trebuchet MS", "Segoe UI", sans-serif; color: var(--ink); background: linear-gradient(180deg, #fff0cb 0%, #fffaf1 100%); }
+    header { border-bottom: 4px solid var(--ink); background: #fff3cf; }
+    .wrap, .main { max-width: 1100px; margin: 0 auto; padding: 18px 20px; overflow: hidden; }
+    .logo { float: left; font-size: 1.8rem; font-weight: bold; }
+    nav { float: right; margin-top: 8px; }
+    nav a { color: var(--ink); text-decoration: none; font-weight: bold; margin-left: 16px; }
+    .headline { padding-top: 28px; }
+    .video-row { overflow: hidden; margin: 18px 0 30px; }
+    .video-card { float: left; width: 48%; margin-right: 4%; border: 3px solid var(--ink); background: #fff; padding: 18px; min-height: 290px; }
+    .video-card:nth-child(2n) { margin-right: 0; }
+    .screen {
+      width: 100%;
+      height: 170px;
+      border: 3px solid var(--ink);
+      display: block;
+      background: #000;
+      object-fit: cover;
+    }
+    .video-link {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+    }
+    .watch {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 14px;
+      border: 2px solid var(--ink);
+      background: var(--surface);
+      font-weight: bold;
+    }
+    .note { border-left: 6px solid var(--accent); padding: 6px 0 6px 16px; background: var(--surface); margin-bottom: 22px; }
+    footer { text-align: center; background: #23180e; color: #fff3d1; padding: 22px; }
+    @media (max-width: 800px) {
+      .logo, nav, .video-card { float: none; width: 100%; }
+      .video-card { margin-right: 0; min-height: auto; margin-bottom: 20px; }
+      nav { margin-top: 12px; }
+      nav a { display: inline-block; margin: 0 12px 10px 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="logo">Kahkaha Kutusu</div>
+      <nav aria-label="Ana gezinme">
+        <a href="index.html">Anasayfa</a>
+        <a href="resimler.html">Komik Resimler</a>
+        <a href="videolar.html">Komik Videolar</a>
+        <a href="yazilar.html">Komik Yazilar</a>
+        <a href="kayit.html">Kayit</a>
+        <a href="giris.htm">Giris</a>
+      </nav>
+    </div>
+  </header>
+  <main class="main">
+    <section class="headline">
+      <h1>Komik Videolar</h1>
+      <p>Bu sayfada sadece HTML kullanildigi icin gercek video yerine video kutulari ve icerik aciklamalari yer aliyor. Her kutu izlenince neler olacagini hayal ettiren kisa bir senaryoya sahip.</p>
+    </section>
+    <section class="note">En iyi komedi bazen buyuk olaylarda degil, kucuk sakarliklarda saklidir.</section>
+    <section class="video-row" aria-label="Komik video onerileri">
+      <article class="video-card"><a class="video-link" href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank" rel="noopener noreferrer"><img class="screen" src="https://placehold.co/600x400/ffc44d/23180e?text=Komik+Video+1" alt="Sandalyeye sakince oturmak isterken kucuk bir efsaneye donusen an icin video gorseli"><h2>Sandalyeye sakince oturmak isterken kucuk bir efsaneye donusen an</h2><p>Kisi kendinden emin sekilde sandalyeye yaklasir. Sandalye ise plani farkli yorumlamistir. Sonuc: kimse ciddi kalamaz.</p><span class="watch">YouTube'da izle</span></a></article>
+      <article class="video-card"><a class="video-link" href="https://www.youtube.com/watch?v=9bZkp7q19f0" target="_blank" rel="noopener noreferrer"><img class="screen" src="https://placehold.co/600x400/ffb36b/23180e?text=Komik+Video+2" alt="Evde sessizce dans ederken bir anda aile bireyine yakalanmak icin video gorseli"><h2>Evde sessizce dans ederken bir anda aile bireyine yakalanmak</h2><p>Performans yarida kesilir, goz temasi kurulur, ardindan klasik savunma gelir: "Ben sadece esniyordum."</p><span class="watch">YouTube'da izle</span></a></article>
+    </section>
+    <section class="video-row">
+      <article class="video-card"><a class="video-link" href="https://www.youtube.com/watch?v=lXMskKTw3Bc" target="_blank" rel="noopener noreferrer"><img class="screen" src="https://placehold.co/600x400/ffd175/23180e?text=Komik+Video+3" alt="Online derste kamerayi kapattigini sanip mimik sovu yapmak icin video gorseli"><h2>Online derste kamerayi kapattigini sanip mimik sovu yapmak</h2><p>Ders notlari kisa sureligine ikinci plana duser. Sohbet kutusu sessizdir ama herkesin yuz ifadesi ayni soruyu sorar.</p><span class="watch">YouTube'da izle</span></a></article>
+      <article class="video-card"><a class="video-link" href="https://www.youtube.com/watch?v=ZZ5LpwO-An4" target="_blank" rel="noopener noreferrer"><img class="screen" src="https://placehold.co/600x400/ff9f68/23180e?text=Komik+Video+4" alt="Mutfaga su almaya gidip tam bir mini belgesel yasamak icin video gorseli"><h2>Mutfaga su almaya gidip tam bir mini belgesel yasamak</h2><p>Buzdolabi acilir, dikkat dagilir, atistirmaliklar cagirir ve gorev tanimi yolda unutulur. Son sahnede elde su yoktur ama moral yuksektir.</p><span class="watch">YouTube'da izle</span></a></article>
+    </section>
+  </main>
+  <footer><p>Kahkaha Kutusu | Komik Videolar Bolumu</p></footer>
+</body>
+</html>
