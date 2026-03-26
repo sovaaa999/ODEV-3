@@ -15,4 +15,5 @@ Bu repo, yalnizca HTML kullanilarak hazirlanmis cok sayfali bir komik icerik sit
 
 Bu ortamdan dogrudan yayinlama yapilamadigi icin link alani asagiya birakilmistir:
 
-`Yayin linki: BURAYA_EKLENECEK`
+
+https://sovaaa999.github.io/ODEV-3/
